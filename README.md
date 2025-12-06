@@ -26,8 +26,8 @@ A production-ready Micro-SaaS API that predicts user churn risk using **OpenRout
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/yourusername/churn-predictor.git
-cd churn-predictor
+git clone https://github.com/Hardik-369/ChurnX.git
+cd ChurnX
 pip install -r requirements.txt
 ```
 
@@ -88,3 +88,4 @@ python main.py
 
 ## 📜 License
 MIT License. Feel free to use this as a template for your own Micro-SaaS.
+
